@@ -1,0 +1,53 @@
+{
+  "presets": [
+    {
+      "name": "abc",
+      "sounds": [
+        "ambient-music",
+        "birds",
+        "city"
+      ],
+      "volume": 100,
+      "volumes": {
+        "ambient-music": 55,
+        "birds": 35,
+        "city": 25
+      }
+    },
+    {
+      "name": "night",
+      "sounds": [
+        "stream",
+        "summer-night",
+        "storm",
+        "forest",
+        "green-noise",
+        "warm-piano",
+        "city"
+      ],
+      "volume": 100,
+      "volumes": {
+        "stream": 100,
+        "summer-night": 45,
+        "storm": 50,
+        "forest": 100,
+        "green-noise": 100,
+        "warm-piano": 100,
+        "city": 25
+      }
+    }
+  ],
+  "soundVolumes": {
+    "birds": 35,
+    "ambient-music": 55,
+    "city": 25,
+    "summer-night": 45,
+    "stream": 100,
+    "brown-noise": 60,
+    "pink-noise": 80,
+    "airplane": 95,
+    "guitar": 100,
+    "storm": 50,
+    "warm-piano": 100
+  }
+}
